@@ -71,8 +71,8 @@ Within those two papers, one can see the possibilities that Raspberry Pi offers 
 
 ***
 
-## IN CONCLUSION <img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
-In closure, one can only attempt to grasp the magnitude of the uses of Raspberry Pi. The tech industry's near limitless boundaries have provided this device that seem to have no boundaries within itself. Being virtually inexpensive, it provides users an experience that has an immense advantage in any individual need for Raspberry Pi.Given the power and possiblities of a single Raspberry Pi one can only imagine the potential of many networked units.
+## CONCLUSION <img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
+In conclusion, one can only attempt to grasp the magnitude of the uses of Raspberry Pi. The tech industry's near limitless boundaries have provided this device that seem to have no boundaries within itself. Being virtually inexpensive, it provides users an experience that has an immense advantage in any individual need for Raspberry Pi.Given the power and possiblities of a single Raspberry Pi one can only imagine the potential of many networked units.
 
 ***
 
