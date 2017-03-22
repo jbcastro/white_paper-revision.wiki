@@ -22,7 +22,7 @@ In the beginning, it was comprised of a group of trustees and the project co-fou
 <img src="https://wiki.openwrt.org/_media/media/raspberry_pi_foundation/rpi1bplus.png" width="200px" height="200px" align= "right"/>
 
 
-The Raspberry Pi, originally, was based off a micro-controller that the Atmel Corporation created in 1996 but was truly inspired by Acorn's BBC Micro. The goal in mind was to inspire children to get involved into computers. Their marketing goal for the _Raspberry Pi Foundation_ was to provide two models priced at $25 and $35.<sub>(2)</sub> This paved the way for inexpensive computers for all to have access to.
+The Raspberry Pi originally was inspired by Acorn's BBC Micro and based off a micro-controller that the Atmel Corporation created in 1996. The goal in mind was to inspire children to get involved into computers. Their marketing goal for the _Raspberry Pi Foundation_ was to provide two models priced at $25 and $35.<sub>(2)</sub> This paved the way for inexpensive computers for all to have access to.
 
 Based off the _Raspberry Pi_ website, their mission statement says this: **_"We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn."_**<sub>(3)</sub> It seems that this foundation's focus has always been to provide more for less. This means that they want to provide more computational power for a lower price.
 
