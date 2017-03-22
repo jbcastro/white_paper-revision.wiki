@@ -26,9 +26,9 @@ The Raspberry Pi originally was inspired by Acorn's BBC Micro and based off a mi
 
 Based off the _Raspberry Pi_ website, their mission statement says this: 
 
->"We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn."
+>"We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn."<sub>(3)</sub> 
 
-<sub>(3)</sub> It seems that this foundation's focus has always been to provide more for less. This means that they want to provide more computational power for a lower price.
+It seems that this foundation's focus has always been to provide more for less. This means that they want to provide more computational power for a lower price.
 
  Here is a list of all the specifications for each model that has been released for the Raspberry Pi with each model having more powerful specs than the last.<sub>(4)</sub>
 <a href="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png"><img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png" width="1200" height="500" border="0" /></a>
@@ -57,9 +57,17 @@ Another interesting aspect that users have used Raspberry Pi for was the electro
 
 ## THE FUTURE 
 <img src="https://blog.adafruit.com/wp-content/uploads/2012/06/raspberrypicomputer.png" width="180px" height="180px" align= "right"/>
-In the present uses section, one discovered many possible uses currently, but What truly is in store for Raspberry Pi?  Time will only tell through the power of observation and study.  There is current testing being done by Concrete Jungle, but what other things are being evaluated with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that **_"RaspberryPi can be used by operators to substantially improve established measuring systems via effective sampling devices. Furthermore, the results of this study highlight the importance of adequate sample pretreatment for the quality of on-site measurements."_**<sub>(10)</sub> This paper talks about testing water samples in commercial facilities. 
+In the present uses section, one discovered many possible uses currently, but What truly is in store for Raspberry Pi?  Time will only tell through the power of observation and study.  There is current testing being done by Concrete Jungle, but what other things are being evaluated with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that 
 
-Another interesting use that will be coming in the future is using Raspberry Pi for automation with home appliances. According to a white paper wrote by G.M. Kiran Kumar & Suresh Palaka, **_"The house automation is playing a significant role during these modern days. Manipulating the kitchen appliances if we are abroad is completed using Email that we want merely a system with web connection or perhaps a cell phone that has internet facility. The significant home automation system may also send the response while switching off or on particular appliance. The look objective would be to build a smart handheld remote control and monitoring with embedded Server. The aim of a minimal-cost, simple to use, and scalable solution for web-enabled measurement and control systems is possible. The purpose of the work would be to implement a house automation system through Email according to Raspberry Pi board. To satisfy the purpose of the thesis the next objectives are transported out. Comprehend the architecture of Raspberry Pi board. Discover the python language. Develop python code to interface kitchen appliances to Raspberry Pi board. Test the machine for acceptable operation."_**<sub>(11)</sub> Within those two papers, one can see the possibilities that Raspberry Pi offers and it's future possibilities. 
+>"RaspberryPi can be used by operators to substantially improve established measuring systems via effective sampling devices. Furthermore, the results of this study highlight the importance of adequate sample pretreatment for the quality of on-site measurements."<sub>(10)</sub> 
+
+This paper talks about testing water samples in commercial facilities. 
+
+Another interesting use that will be coming in the future is using Raspberry Pi for automation with home appliances. According to a white paper wrote by G.M. Kiran Kumar & Suresh Palaka 
+
+>"The house automation is playing a significant role during these modern days. Manipulating the kitchen appliances if we are abroad is completed using Email that we want merely a system with web connection or perhaps a cell phone that has internet facility. The significant home automation system may also send the response while switching off or on particular appliance. The look objective would be to build a smart handheld remote control and monitoring with embedded Server. The aim of a minimal-cost, simple to use, and scalable solution for web-enabled measurement and control systems is possible. The purpose of the work would be to implement a house automation system through Email according to Raspberry Pi board. To satisfy the purpose of the thesis the next objectives are transported out. Comprehend the architecture of Raspberry Pi board. Discover the python language. Develop python code to interface kitchen appliances to Raspberry Pi board. Test the machine for acceptable operation."<sub>(11)</sub> 
+
+Within those two papers, one can see the possibilities that Raspberry Pi offers and it's future possibilities. 
 
 ***
 
