@@ -57,7 +57,7 @@ Another interesting aspect that users have used Raspberry Pi for was the electro
 
 ## THE FUTURE 
 <img src="https://blog.adafruit.com/wp-content/uploads/2012/06/raspberrypicomputer.png" width="180px" height="180px" align= "right"/>
-In the present uses section, one discovered many possible uses currently, but What truly is in store for Raspberry Pi?  Time will only tell through the power of observation and study.  There is current testing being done by Concrete Jungle, but what other things are being evaluated with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that 
+In the present uses section, one discovered many possible uses currently, but hat truly is in store for Raspberry Pi can only be told through the power of observation and study.  There is current testing being done by Concrete Jungle, but what other things are being evaluated with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that 
 
 >"RaspberryPi can be used by operators to substantially improve established measuring systems via effective sampling devices. Furthermore, the results of this study highlight the importance of adequate sample pretreatment for the quality of on-site measurements."<sub>(10)</sub> 
 
@@ -72,7 +72,7 @@ Within those two papers, one can see the possibilities that Raspberry Pi offers 
 ***
 
 ## IN CONCLUSION <img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
-In closure, one can only grasp the magnitude of the uses of Raspberry Pi. The tech industry's limitless boundaries have provided this device that seem to have no boundaries within itself. Being virtually inexpensive, it provides users an experience that has an immense advantage in any individual need for Raspberry Pi. If this compact device has the ability of unimaginable uses, one could only imagine the ability of multiple Raspberry Pis. Imagining the power of one Raspberry Pi's potential, it may pave the way to facilitate an extensive amount of clustered Raspberry Pis powered together.
+In closure, one can only attempt to grasp the magnitude of the uses of Raspberry Pi. The tech industry's near limitless boundaries have provided this device that seem to have no boundaries within itself. Being virtually inexpensive, it provides users an experience that has an immense advantage in any individual need for Raspberry Pi.Given the power and possiblities of a single Raspberry Pi one can only imagine the potential of many networked units.
 
 ***
 
